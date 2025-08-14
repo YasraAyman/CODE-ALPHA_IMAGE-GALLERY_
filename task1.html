@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Image Gallery</title>
+    <link rel="stylesheet" href="task1.css">
+</head>
+<body>
+    <div class="container">
+        <h1 style="text-align: center; margin-bottom: 30px; color: #333;">Elegant Image Gallery</h1>
+        
+        <div class="gallery">
+            <div class="slides-container">
+               
+                <div class="slide active" data-index="0">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a862cd5c-fff2-4f0e-b9e2-d36267f78976.png" 
+                         alt="Majestic snow-capped mountain range at sunrise with pink and orange sky reflecting on a calm alpine lake">
+                    <div class="caption">
+                        <h3>Majestic Mountain Landscape</h3>
+                        <p>Rolling green hills lead to rugged peaks, with morning mist lifting from the valley.</p>
+                    </div>
+                </div>
+                
+              
+                <div class="slide" data-index="1">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/86f9dfd5-fa83-401e-a1ff-87dddeef1868.png" 
+                         alt="White sandy beach with crystal clear turquoise water and palm trees in the Maldives">
+                    <div class="caption">
+                        <h3>Tropical Paradise</h3>
+                        <p>Pristine beach with powder-soft sand and waters in mesmerizing shades of blue.</p>
+                    </div>
+                </div>
+                
+               
+                <div class="slide" data-index="2">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5520453d-24fe-44bb-bead-aff613cfedbb.png" 
+                         alt="Modern metropolitan skyline at twilight with glittering skyscraper lights">
+                    <div class="caption">
+                        <h3>Metropolitan Skyline</h3>
+                        <p>The city that never sleeps, illuminated by countless lights against the dusk sky.</p>
+                    </div>
+                </div>
+                
+              
+                <div class="slide" data-index="3">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1b072a76-8873-465e-82b4-a6c89630c319.png" 
+                         alt="Golden sand dunes with a solitary tree under dramatic sunset clouds">
+                    <div class="caption">
+                        <h3>Desert Serenity</h3>
+                        <p>Striking contrasts of endless dunes and the vast desert sky.</p>
+                    </div>
+                </div>
+                
+              
+                <div class="slide" data-index="4">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d4137012-dc9b-4660-a81b-98677381580e.png" 
+                         alt="Vibrant green aurora borealis dancing across the night sky above snow-covered landscape">
+                    <div class="caption">
+                        <h3>Northern Lights Display</h3>
+                        <p>Nature's mesmerizing light show in the Arctic winter sky.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav-controls">
+                <button class="nav-btn prev-btn" aria-label="Previous image">❮</button>
+                <button class="nav-btn next-btn" aria-label="Next image">❯</button>
+            </div>
+        </div>
+        
+        <div class="gallery-controls" style="text-align: center; margin-top: 20px;">
+            <button class="open-btn" style="padding: 10px 20px; background: #4169E1; color: white; border: none; border-radius: 5px; cursor: pointer;">Open Lightbox</button>
+        </div>
+    </div>
+    
+    
+    <div class="lightbox">
+        <div class="lightbox-content">
+            <button class="close-btn">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+            <div id="lightbox-caption" style="color: white; text-align: center; margin-top: 10px;"></div>
+        </div>
+    </div>
+<script src="task1.js"></script>
+   
+</body>
+</html>
+
